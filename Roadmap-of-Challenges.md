@@ -8,3 +8,5 @@
 * October 2019: No. 6
 * November 2019: No. 7
 * December 2019: No. 4
+
+**For reference :** **[Challenges](https://github.com/0x48piraj/IoTGoat/wiki/Challenges)**
