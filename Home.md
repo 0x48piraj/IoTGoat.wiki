@@ -9,9 +9,10 @@ The vulnerabilities will be based on the top 10 vulnerabilities as documented by
 
 ## Contents
 
-1. Setting Up
-2. Building Development Environment
-3. Challenges
+1. [Setting Up](https://github.com/0x48piraj/IoTGoat/wiki/Home)
+2. [Building Development Environment](https://github.com/0x48piraj/IoTGoat/wiki/Getting-Started)
+3. [Challenges](https://github.com/0x48piraj/IoTGoat/wiki/Challenges)
+4. [Road map](https://github.com/0x48piraj/IoTGoat/wiki/Roadmap-of-Challenges)
 
 
 ### References
